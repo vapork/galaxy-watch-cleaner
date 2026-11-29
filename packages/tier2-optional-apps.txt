@@ -1,0 +1,32 @@
+# ==============================================================================
+# Tier 2: Optional Apps (Review & Comment Out Any Apps You Actually Use)
+# ==============================================================================
+# Apps you use strictly on your phone (or never open on your wrist) often linger
+# in Watch RAM or spawn background sessions/wakelocks.
+#
+# KEEP LIST (NOT included below — preserved automatically):
+#   * Samsung Health & Health Monitor (ECG/BP)
+#   * Google Assistant / Gemini + required Samsung hooks (messaging, gallery, video, alarm)
+#   * Samsung Pay / Wallet, Google Maps, Phone/Dialer, Messages, Modes & Routines
+#   * Media Controller & Wear Media Sessions (needed to control phone music/video!)
+# ==============================================================================
+
+# --- User / Third-Party Play Store Apps (Uninstalled for user 0 via `-OptionalApps`) ---
+com.spotify.music                             # Spotify Wear app (comment out if you stream offline from watch)
+com.google.android.apps.youtube.music         # YouTube Music Wear app (phone playback still works via Media Controller)
+com.microsoft.office.outlook                  # Outlook Wear companion
+com.google.android.keep                       # Google Keep Wear notes
+com.nike.plusgps                              # Nike Run Club Wear app
+
+# --- Redundant / Optional Samsung Watch Apps (Disabled via `-OptionalApps`) ---
+com.samsung.android.app.reminder              # Samsung Reminder (~34MB RAM active)
+com.samsung.android.wear.voicerecorder        # Samsung Voice Recorder (~27MB RAM cached)
+com.samsung.android.wearable.music            # Samsung Music player
+com.samsung.android.wear.musictransfer        # Phone-to-watch local MP3 transfer tool
+com.samsung.android.oneconnect                # SmartThings Watch app
+com.samsung.android.scloud                    # Samsung Cloud Watch sync
+com.samsung.sree                              # Samsung Global Goals
+com.samsung.sree.classic                      # Global Goals watch face
+com.samsung.sree.countdown                    # Global Goals countdown face
+com.samsung.sree.digital                      # Global Goals digital face
+com.samsung.sree.spin                         # Global Goals spin face

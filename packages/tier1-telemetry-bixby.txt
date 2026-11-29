@@ -1,0 +1,32 @@
+# ==============================================================================
+# Tier 1: Safe Telemetry, Tracking, Demo & Unused Bixby / TTS Bloat
+# ==============================================================================
+# Safe for virtually all Galaxy Watch 4 / 5 / 6 / 7 / Ultra users (One UI Watch 5-8).
+# Disables telemetry daemons, unused Bixby listeners (when using Google Assistant /
+# Gemini), duplicate Samsung TTS, Smart Switch migration watchers, and Android 16
+# AdTopics / Federated Compute privacy-sandbox services.
+#
+# Lines starting with # are comments. Everything is disabled per-user (--user 0)
+# and is 100% reversible via `-Restore` / `pm enable <package>`.
+# ==============================================================================
+
+# --- Samsung Telemetry, AI Tracking & Enterprise Stubs ---
+com.samsung.android.watch.runestone.app       # Samsung Customization Service (Runestone KeepAliveService + alarm wakeups)
+com.sec.android.diagmonagent                  # Samsung Diagnostic logging agent (UsageStatsMonitor wakelocks)
+com.samsung.android.dqagent                   # Device Quality telemetry reporter
+com.sds.emm.cloud.knox.samsung                # Knox Cloud Enterprise MDM agent
+com.samsung.android.watch.selfdiagnostics     # Samsung Members hardware self-test app
+com.google.android.apps.wearable.retailattractloop # Store demo attract loop
+com.samsung.android.aircommandmanager         # Leftover One UI Air Command stub
+
+# --- Android 16 / Wear OS Privacy Sandbox & Ad Telemetry ---
+com.android.adservices.api                    # Android AdTopics / AdServices API
+com.android.federatedcompute.services         # On-device federated learning telemetry
+com.android.ondevicepersonalization.services  # On-device ad personalization engine
+
+# --- One-Time Migration & Duplicate Speech / Assistant Services ---
+com.samsung.android.wear.smartswitchassistant # Smart Switch ContentObserverService (23MB+ RAM after setup)
+com.samsung.SMT                               # Samsung TTS (comment out if using Bixby instead of Google Assistant)
+com.samsung.android.bixby.agent               # Bixby Voice agent (comment out if you use Bixby)
+com.samsung.android.bixby.wakeup              # Bixby "Hi Bixby" hotword listener
+com.samsung.android.intellivoiceservice       # Samsung IntelliVoice backend

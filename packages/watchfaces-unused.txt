@@ -1,0 +1,41 @@
+# ==============================================================================
+# Unused Preloaded Stock Samsung Watch Faces
+# ==============================================================================
+# Removes unused preloaded watch face APKs from user 0 picker & preview caches.
+#
+# KEPT BY DEFAULT (commented out or omitted):
+#   * Simple Classic + Ticking Sound (simpleclassic, tickingsound)
+#   * Health Modular & Info Modular (healthmodular, infomodular)
+#   * Simple Basic & Basic Dashboard (simplebasic, basicdashboard)
+#   * Core helpers: companionhelper, complicationhelper, watchface.runtime, dwf.receiver
+# ==============================================================================
+
+com.samsung.android.watch.watchface.analogmodular
+com.samsung.android.watch.watchface.analoguefont
+com.samsung.android.watch.watchface.animal
+com.samsung.android.watch.watchface.aremoji
+com.samsung.android.watch.watchface.basicclock
+com.samsung.android.watch.watchface.bespoke
+com.samsung.android.watch.watchface.bitmoji
+com.samsung.android.watch.watchface.boldindex
+com.samsung.android.watch.watchface.digitalfont
+com.samsung.android.watch.watchface.digitalmodular
+com.samsung.android.watch.watchface.dualwatch
+com.samsung.android.watch.watchface.dynamicfont
+com.samsung.android.watch.watchface.emergency
+com.samsung.android.watch.watchface.endangeredanimal
+com.samsung.android.watch.watchface.flowergarden
+com.samsung.android.watch.watchface.gradientfont
+com.samsung.android.watch.watchface.large
+com.samsung.android.watch.watchface.livewallpaper
+com.samsung.android.watch.watchface.mypebble
+com.samsung.android.watch.watchface.myphoto
+com.samsung.android.watch.watchface.mystyle
+com.samsung.android.watch.watchface.premiumanalog
+com.samsung.android.watch.watchface.simpleanalogue
+com.samsung.android.watch.watchface.simplecomplication
+com.samsung.android.watch.watchface.superfiction
+com.samsung.android.watch.watchface.together
+com.samsung.android.watch.watchface.tomcat
+com.samsung.android.watch.watchface.typography
+com.samsung.android.watch.watchface.weather
