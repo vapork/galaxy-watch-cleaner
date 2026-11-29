@@ -30,8 +30,8 @@ For full technical metrics and `dumpsys` findings, read the [One UI Watch 8 Fore
 
 | Metric | Stock One UI Watch 8 | After Galaxy Watch Cleaner | Improvement |
 | :--- | :---: | :---: | :--- |
-| **`MemAvailable`** | `203,724 kB` (~199 MiB) | **`357,140 kB` (~349 MiB)+** | **+75%+ available RAM** |
-| **Cached Page Headroom** | `218,788 kB` | **`382,304 kB`+** | Reduced `kswapd0` zRAM thrashing |
+| **`MemAvailable`** | `203,724 kB` (~199 MiB) | **`420,172 kB` (~410 MiB)** | **+106% available RAM (2.06x)** |
+| **Raw `MemFree`** | `54,776 kB` (~53 MiB) | **`175,352 kB` (~171 MiB)** | **3.2x free RAM headroom** |
 | **Telemetry / Bloat Services** | `KeepAlive`, `SamsungTTS`, `ContentObserver`, `diagmonagent` | **0 active bloat services** | Eliminated idle background wakeups |
 | **Core Daily Apps Dexopt** | `speed-profile` / `verify` | **`status=speed` (Full AOT)** | Instant cold opens & lower wakeup CPU |
 | **UI Transition Scale** | `1.0x` | **`0.5x`** | 2x faster tile & drawer animations |
